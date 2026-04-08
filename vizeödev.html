@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kişisel Portföy Projesi</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header, footer { background:green; color:   #222; color:white; text-align: center; padding: 20px; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    section { padding: 40px; }
+    .card { border: 1px solid #ddd; padding: 20px; border-radius: 12px; margin: 10px 0; }
+    button { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Benim Web Projem</h1>
+    <nav>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+    <p>Merhaba, ben Seniha Akbulut Gümüşhane Ünüversitesi Meslek yüksek okulunda Bilgisayar
+    Programcılığı okuyan bir öğrenciyim yazılım alanında kendimi geliştirmeye çalışıyorum
+    ve bunun içinde projeler geliştiriyorum geliştirdiğim projelerde yazılımı daha iyi
+    tanıyor ve pratikleştiriyorum. Yazılımı hayatımın bir parçası yapıp geleceğimi bu alan 
+    üzerinden inşa etmek istyorum.</p>
+  </section>
+
+  <section id="yetenek ve eğitim">
+    <h2>yetenek ve eğtim</h2>
+    <p>grafik ve tasarım alanında geliştiriyorum kendimi, yazılım dili üzerinde çalışmalar
+        yapıyorum,algoritma çözümleri yaparım,veri tabanı üzerinde çalışırım.
+    </p>
+
+  </section>
+
+  <section id="projeler">
+    <h2>Projeler</h2>
+    <div class="card">grafik ve animasyon projesi</div>
+    <div class="card">yazılım dili projesi</div>
+    <div class="card">algoritma projesi</div>
+    <div class="card">veri tabanı projesi</div>
+    <div class="card">internet projesi</div>
+    <button onclick="mesajGoster()"> Tıkla</button>
+    <p id="mesaj"></p>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <form>
+      <input type="text" placeholder="SENİHA" required><br><br>
+      <input type="text" placeholder="seniha36/Seniha-Akbulut.html"
+      <button type="submit">Gönder</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>2026 © İnternet Programcılığı Projesi</p>
+  </footer>
+
+  <script>
+    function mesajGoster() {
+      document.getElementById('mesaj').innerText = 'Buton başarıyla çalıştı!';
+    }
+  </script>
+</body>
+</html>
+</body>
+</html>
